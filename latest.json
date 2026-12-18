@@ -1,14 +1,14 @@
 {
   "name": "BarFiles",
-  "version": "1.3.1",
-  "tag": "v1.3.1",
-  "published_at": "2026-12-18T21:00:00Z",
+  "version": "1.3.2",
+  "tag": "v1.3.2",
+  "published_at": "2026-12-18T21:30:00Z",
   "platform": "windows-x64",
   "installer": {
-    "filename": "BarFiles-Setup-1.3.1-x64.exe",
-    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.1/BarFiles-Setup-1.3.1-x64.exe",
-    "size_bytes": 37680236,
-    "sha256": "CD218103A9DE0098DDF84E6D6D9FB27E7D28467571C40082287DD313F3608271"
+    "filename": "BarFiles-Setup-1.3.2-x64.exe",
+    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.2/BarFiles-Setup-1.3.2-x64.exe",
+    "size_bytes": 38056438,
+    "sha256": "5A47900A18DE758C804A19CBFBC8D22AE03EC52FB5269D9C3B7BAA5909C0B6BA"
   },
-  "notes": "Uygulama içi SHA-256 doğrulamalı güncelleyici, Aç/Kaydet diyalog DLL'i (rustyfiles_dialog.dll), sağ araç çubuğuna taşınan Sekme eylemleri ve sadeleştirilmiş Ayarlar (Dock, Ferry, Eklenti mağazası, Hız testi, HyperMouse, Öneriler, Sezonsal ve sistem tepsisi simgesi kaldırıldı)."
+  "notes": "Modern koyu güncelleme penceresi (eski kurulum penceresi kaldırıldı), uygulama içi canlı yüzde/MB indirme çubuğu ve koyu temalı modern kurulum sihirbazı."
 }
