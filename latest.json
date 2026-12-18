@@ -1,0 +1,14 @@
+{
+  "name": "BarFiles",
+  "version": "1.3.0",
+  "tag": "v1.3.0",
+  "published_at": "2026-12-18T05:45:00Z",
+  "platform": "windows-x64",
+  "installer": {
+    "filename": "BarFiles-Setup-1.3.0-x64.exe",
+    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.0/BarFiles-Setup-1.3.0-x64.exe",
+    "size_bytes": 38056774,
+    "sha256": "2E5123B5A6834AB912EA35DEAE873C525CF75BD9D0FC7514F5E660A5A20F47A1"
+  },
+  "notes": "İlk resmi BarFiles v1.3.0 kurulum paketi: Control Flow Guard (/GUARD:CF), 6'lı uygulama içi ikon seçici, DirectLook hızlı önizleme ve temiz BarFiles arayüzü."
+}
