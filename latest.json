@@ -1,14 +1,14 @@
 {
   "name": "BarFiles",
-  "version": "1.3.2",
-  "tag": "v1.3.2",
-  "published_at": "2026-12-18T21:30:00Z",
+  "version": "1.3.3",
+  "tag": "v1.3.3",
+  "published_at": "2026-12-21T00:05:00Z",
   "platform": "windows-x64",
   "installer": {
-    "filename": "BarFiles-Setup-1.3.2-x64.exe",
-    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.2/BarFiles-Setup-1.3.2-x64.exe",
-    "size_bytes": 38056438,
-    "sha256": "5A47900A18DE758C804A19CBFBC8D22AE03EC52FB5269D9C3B7BAA5909C0B6BA"
+    "filename": "BarFiles-Setup-1.3.3-x64.exe",
+    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.3/BarFiles-Setup-1.3.3-x64.exe",
+    "size_bytes": 39726921,
+    "sha256": "B8F2E9EE8FD7B517BA0288FAF96824D0D95A025D20EDE429478BF04E6A107D80"
   },
-  "notes": "Modern koyu güncelleme penceresi (eski kurulum penceresi kaldırıldı), uygulama içi canlı yüzde/MB indirme çubuğu ve koyu temalı modern kurulum sihirbazı."
+  "notes": "Upstream rustyfiles v1.3.2 güncellemesi birleştirildi: güvenlik düzeltmeleri, 1.7–2x daha hızlı isim sıralaması, aksanlı harf sıralaması, yeni öğeyi anında yeniden adlandırma, simge güncelleme düzeltmesi, güncellenmiş dialog DLL ve Smart App Control uyarısı."
 }
