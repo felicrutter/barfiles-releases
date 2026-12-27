@@ -1,14 +1,14 @@
 {
   "name": "BarFiles",
-  "version": "1.3.4",
-  "tag": "v1.3.4",
-  "published_at": "2026-12-22T18:43:00Z",
+  "version": "1.3.5",
+  "tag": "v1.3.5",
+  "published_at": "2026-12-27T01:23:00Z",
   "platform": "windows-x64",
   "installer": {
-    "filename": "BarFiles-Setup-1.3.4-x64.exe",
-    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.4/BarFiles-Setup-1.3.4-x64.exe",
-    "size_bytes": 43216501,
-    "sha256": "296BED8A76F13A61C1A8AD857F5EAEC4E10C05DFDCA72238AE20FED1945FA676"
+    "filename": "BarFiles-Setup-1.3.5-x64.exe",
+    "url": "https://github.com/felicrutter/barfiles-releases/releases/download/v1.3.5/BarFiles-Setup-1.3.5-x64.exe",
+    "size_bytes": 44544162,
+    "sha256": "3DE6F40DE632D89942AFC51C9A1E5D44E43BA70A679C8EEE2FBA60E2C77B5FFE"
   },
-  "notes": "GitHub yıldız ve bağış şeritleri tamamen kaldırıldı. Upstream rustyfiles v1.3.3 birleştirildi: cam efektiyle anında açılan pencereler, ilk tıkta çalışan kapatma düğmesi, DirectLook birleşimi, Geri/İleri fare tuşları, Bağlantı hedefi sütunu ve RTL beta dilleri."
+  "notes": "Upstream rustyfiles v1.3.4 (kararlı sürüm) birleştirildi: yeni hafif rf-ui arayüz kütüphanesi, daha düşük CPU kullanımı, sağ tık menüsü düzeltmeleri, PDF küçük resim güvenliği ve DirectX device lost sonrası temiz kurtarma."
 }

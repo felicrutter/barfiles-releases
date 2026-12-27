@@ -4,21 +4,21 @@
 
 ---
 
-## İndir (Son Sürüm — v1.3.4)
+## İndir (Son Sürüm — v1.3.5)
 
-**[BarFiles-Setup-1.3.4-x64.exe İndir (41.21 MB)](https://github.com/felicrutter/barfiles-releases/releases/latest/download/BarFiles-Setup-1.3.4-x64.exe)**
+**[BarFiles-Setup-1.3.5-x64.exe İndir (42.48 MB)](https://github.com/felicrutter/barfiles-releases/releases/latest/download/BarFiles-Setup-1.3.5-x64.exe)**
 
 - Tüm sürümler: [Releases](https://github.com/felicrutter/barfiles-releases/releases)
 - Güncelleme akışı: [`latest.json`](latest.json)
 
 ### SHA-256 Doğrulama
 ```text
-296BED8A76F13A61C1A8AD857F5EAEC4E10C05DFDCA72238AE20FED1945FA676  BarFiles-Setup-1.3.4-x64.exe
+3DE6F40DE632D89942AFC51C9A1E5D44E43BA70A679C8EEE2FBA60E2C77B5FFE  BarFiles-Setup-1.3.5-x64.exe
 ```
 
 PowerShell ile doğrulamak için:
 ```powershell
-Get-FileHash .\BarFiles-Setup-1.3.4-x64.exe -Algorithm SHA256
+Get-FileHash .\BarFiles-Setup-1.3.5-x64.exe -Algorithm SHA256
 ```
 
 ---
